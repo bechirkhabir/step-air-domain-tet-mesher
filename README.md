@@ -1,6 +1,6 @@
 # STEP air-domain tetrahedral mesher: a CAD-to-FEM benchmark task
 
-A benchmark task for AI coding agents, built for AfterQuery's Shiba program (`afterquery/step-air-domain-tet-mesher`). The agent must write a command-line tool that turns a multi-solid STEP assembly into the single labelled tetrahedral mesh an electromagnetic field solver needs: the parts plus the air around them, with every interface sharing its nodes.
+A benchmark task for AI coding agents. The agent must write a command-line tool that turns a multi-solid STEP assembly into the single labelled tetrahedral mesh an electromagnetic field solver needs: the parts plus the air around them, with every interface sharing its nodes.
 
 The repository is the complete task bundle: the agent's starting workspace, the full specification, the acceptance cases with their exact answers, the checker, and a reference solution that passes every case.
 
