@@ -1,0 +1,49 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 10.0,
+  "regions": [
+    {
+      "name": "board",
+      "probe": [
+        50.0,
+        30.0,
+        0.5
+      ]
+    },
+    {
+      "name": "chip",
+      "probe": [
+        30.0,
+        20.0,
+        1.5
+      ]
+    },
+    {
+      "name": "pin",
+      "probe": [
+        70.0,
+        40.0,
+        2.5
+      ]
+    },
+    {
+      "name": "can",
+      "probe": [
+        15.0,
+        45.0,
+        4.0
+      ]
+    },
+    {
+      "name": "can_ring",
+      "probe": [
+        15.0,
+        50.5,
+        4.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.005,
+  "max_tetrahedra": 1100000,
+  "min_mean_ratio": 0.13
+}

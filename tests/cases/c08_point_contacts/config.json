@@ -1,0 +1,49 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 20.0,
+  "regions": [
+    {
+      "name": "plate",
+      "probe": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "name": "ball_1",
+      "probe": [
+        -8.0,
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "name": "ball_2",
+      "probe": [
+        -2.0,
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "name": "ball_3",
+      "probe": [
+        9.0,
+        6.0,
+        3.0
+      ]
+    },
+    {
+      "name": "ring",
+      "probe": [
+        -5.0,
+        -7.0,
+        4.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 390000,
+  "min_mean_ratio": 0.0013
+}

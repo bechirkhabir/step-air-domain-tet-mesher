@@ -1,0 +1,41 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 30.0,
+  "regions": [
+    {
+      "name": "base",
+      "probe": [
+        0.0,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "name": "riser",
+      "probe": [
+        7.0,
+        7.0,
+        14.0
+      ]
+    },
+    {
+      "name": "ball",
+      "probe": [
+        -18.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "name": "ball_ring",
+      "probe": [
+        -12.5,
+        0.0,
+        16.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 450000,
+  "min_mean_ratio": 0.16
+}

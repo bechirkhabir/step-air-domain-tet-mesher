@@ -1,0 +1,150 @@
+{
+  "case": "example",
+  "kind": "mesh",
+  "clearance_percent_per_side": 25.0,
+  "solids": [
+    {
+      "name": "yoke",
+      "label": 1,
+      "base": {
+        "type": "box",
+        "center": [
+          12.0,
+          -4.0,
+          3.0
+        ],
+        "size": [
+          24.0,
+          16.0,
+          6.0
+        ],
+        "rotate_z_deg": 0.0
+      },
+      "minus": [],
+      "probe": [
+        12.0,
+        -4.0,
+        3.0
+      ],
+      "volume": 2304.0
+    },
+    {
+      "name": "pole",
+      "label": 2,
+      "base": {
+        "type": "box",
+        "center": [
+          6.0,
+          -4.0,
+          9.0
+        ],
+        "size": [
+          8.0,
+          8.0,
+          6.0
+        ],
+        "rotate_z_deg": 0.0
+      },
+      "minus": [],
+      "probe": [
+        6.0,
+        -4.0,
+        9.0
+      ],
+      "volume": 384.0
+    },
+    {
+      "name": "conductor",
+      "label": 3,
+      "base": {
+        "type": "cylinder",
+        "base": [
+          22.0,
+          -4.0,
+          8.0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "radius": 2.5,
+        "height": 10.0
+      },
+      "minus": [],
+      "probe": [
+        22.0,
+        -4.0,
+        13.0
+      ],
+      "volume": 196.34954084936209
+    }
+  ],
+  "assembly_bounds": [
+    [
+      0.0,
+      -12.0,
+      0.0
+    ],
+    [
+      24.5,
+      4.0,
+      18.0
+    ]
+  ],
+  "outer_box": [
+    [
+      -6.125,
+      -16.0,
+      -4.5
+    ],
+    [
+      30.625,
+      8.0,
+      22.5
+    ]
+  ],
+  "cavities": [],
+  "interferences": [],
+  "kernel_crosscheck": [
+    {
+      "name": "yoke",
+      "occ_volume": 2304.0,
+      "analytic_volume": 2304.0,
+      "occ_bounds": [
+        -1e-07,
+        -12.0000001,
+        -1e-07,
+        24.0000001,
+        4.0000001,
+        6.0000001
+      ]
+    },
+    {
+      "name": "pole",
+      "occ_volume": 384.0,
+      "analytic_volume": 384.0,
+      "occ_bounds": [
+        1.9999999,
+        -8.0000001,
+        5.9999999,
+        10.0000001,
+        1e-07,
+        12.0000001
+      ]
+    },
+    {
+      "name": "conductor",
+      "occ_volume": 196.34954084936206,
+      "analytic_volume": 196.34954084936209,
+      "occ_bounds": [
+        19.4999999,
+        -6.5000001,
+        7.9999999,
+        24.5000001,
+        -1.4999999,
+        18.0000001
+      ]
+    }
+  ]
+}

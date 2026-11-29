@@ -1,0 +1,191 @@
+{
+  "case": "c15_nested_shells",
+  "kind": "mesh",
+  "clearance_percent_per_side": 20.0,
+  "solids": [
+    {
+      "name": "outer_shell",
+      "label": 1,
+      "base": {
+        "type": "sphere",
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 12.0
+      },
+      "minus": [
+        {
+          "type": "sphere",
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 11.7
+        }
+      ],
+      "probe": [
+        0.0,
+        0.0,
+        11.85
+      ],
+      "volume": 529.4086276123389
+    },
+    {
+      "name": "inner_shell",
+      "label": 2,
+      "base": {
+        "type": "sphere",
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 8.0
+      },
+      "minus": [
+        {
+          "type": "sphere",
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 7.7
+        }
+      ],
+      "probe": [
+        0.0,
+        0.0,
+        7.85
+      ],
+      "volume": 232.33962628888662
+    },
+    {
+      "name": "kernel",
+      "label": 3,
+      "base": {
+        "type": "sphere",
+        "center": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "radius": 3.0
+      },
+      "minus": [],
+      "probe": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "volume": 113.09733552923254
+    }
+  ],
+  "assembly_bounds": [
+    [
+      -12.0,
+      -12.0,
+      -12.0
+    ],
+    [
+      12.0,
+      12.0,
+      12.0
+    ]
+  ],
+  "outer_box": [
+    [
+      -16.8,
+      -16.8,
+      -16.8
+    ],
+    [
+      16.8,
+      16.8,
+      16.8
+    ]
+  ],
+  "cavities": [
+    {
+      "name": "shell_gap",
+      "inside": {
+        "type": "sphere",
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 11.7
+      },
+      "volume": 4564.160261407912,
+      "probe": [
+        0.0,
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "name": "inner_pocket",
+      "inside": {
+        "type": "sphere",
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 7.7
+      },
+      "volume": 1799.2236230325127,
+      "probe": [
+        -4.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "interferences": [],
+  "kernel_crosscheck": [
+    {
+      "name": "outer_shell",
+      "occ_volume": 529.408627612338,
+      "analytic_volume": 529.4086276123389,
+      "occ_bounds": [
+        -12.0000001,
+        -12.0000001,
+        -12.0000001,
+        12.0000001,
+        12.0000001,
+        12.0000001
+      ]
+    },
+    {
+      "name": "inner_shell",
+      "occ_volume": 232.3396262888873,
+      "analytic_volume": 232.33962628888662,
+      "occ_bounds": [
+        -8.0000001,
+        -8.0000001,
+        -8.0000001,
+        8.0000001,
+        8.0000001,
+        8.0000001
+      ]
+    },
+    {
+      "name": "kernel",
+      "occ_volume": 113.09733552923255,
+      "analytic_volume": 113.09733552923254,
+      "occ_bounds": [
+        -2.5000001,
+        -3.0000001,
+        -3.0000001,
+        3.5000001,
+        3.0000001,
+        3.0000001
+      ]
+    }
+  ]
+}

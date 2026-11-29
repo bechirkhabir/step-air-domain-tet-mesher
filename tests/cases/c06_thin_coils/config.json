@@ -1,0 +1,33 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 25.0,
+  "regions": [
+    {
+      "name": "core",
+      "probe": [
+        0.0,
+        0.0,
+        15.0
+      ]
+    },
+    {
+      "name": "coil_inner",
+      "probe": [
+        10.6,
+        0.0,
+        12.0
+      ]
+    },
+    {
+      "name": "coil_outer",
+      "probe": [
+        0.0,
+        13.0,
+        18.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 1900000,
+  "min_mean_ratio": 0.14
+}

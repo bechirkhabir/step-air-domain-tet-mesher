@@ -1,0 +1,37 @@
+[    0.5s] assembly bounds [0.0, -12.0, 0.0] [24.5, 4.0, 18.0]
+[    0.5s] preflight: no interference
+[    0.6s] partition: 1 air components, 1 air volumes
+[    0.6s] sizes: air 4.41; solids {1: 4.4026, 2: 2.4228, 3: 1.9374}; smallest face size 0.3292
+[    0.6s] surface mesh round 1
+[    0.8s]   5656 triangles
+[    0.8s] surface fidelity round 1: 1 faces above 0.008 mm (worst 0.011)
+[    0.8s]   face 13 (Cylinder): deviation 0.01101 mm at size 0.3292
+[    0.8s] surface mesh round 2
+[    1.2s]   8694 triangles
+[    4.8s] volume mesh generated (attempt 1, 3D algorithm 1)
+[    5.6s] status ok
+ 
+tool finished in 6.3 s (user 61873)
+checks took 2.7 s
+PASS  finished_in_time  runtime_s=6.3, limit_s=840
+PASS  input_untouched  
+PASS  report_status_ok  status="ok"
+PASS  files_parse  
+PASS  positive_orientation  nonpositive=0
+PASS  tetrahedron_budget  tetrahedra=93484, limit=130000
+PASS  element_quality  min_mean_ratio=0.2887227889698235, limit=0.14
+PASS  region_labels  present=[1, 2, 3, 1001], expected=[1, 2, 3, 1001], names_match=true
+PASS  faces_manifold  max_face_use=2
+PASS  boundary_only_on_outer_box  stray_boundary_faces=0
+PASS  outer_box_extents  max_error_mm=0.0, tolerance_mm=0.006870953354520754
+PASS  partition_volume  mesh_volume=23814.0, box_volume=23814.0
+PASS  outer_face_labels  labels_match=true, planes_covered=true
+PASS  no_air_to_air_interfaces  faces=0
+PASS  surface_deviation  worst_mm={"yoke": 0.0, "pole": 0.0, "conductor": 0.004143646281362656}, limit_mm=0.01
+PASS  region_volumes  relative_error={"yoke": 0.0, "pole": 0.0, "conductor": -0.0012347135624267897}
+PASS  region_identity  probe_labels=[1, 2, 3, 1001], expected_cavity_labels=[]
+PASS  partition_classification  samples=256646, misclassified=0, unlocated=0
+PASS  connected_regions  components={"1": 1, "2": 1, "3": 1, "1001": 1}
+PASS  medit_matches_msh  
+PASS  report_consistent  
+21/21 checks passed: every acceptance check holds for this assembly

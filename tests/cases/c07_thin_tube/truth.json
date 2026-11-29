@@ -1,0 +1,130 @@
+{
+  "case": "c07_thin_tube",
+  "kind": "mesh",
+  "clearance_percent_per_side": 25.0,
+  "solids": [
+    {
+      "name": "tube",
+      "label": 1,
+      "base": {
+        "type": "cylinder",
+        "base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "radius": 15.0,
+        "height": 25.0
+      },
+      "minus": [
+        {
+          "type": "cylinder",
+          "base": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "radius": 14.8,
+          "height": 27.0,
+          "removes": 17203.36137105771
+        }
+      ],
+      "probe": [
+        14.9,
+        0.0,
+        12.5
+      ],
+      "volume": 468.0973053848793
+    },
+    {
+      "name": "rod",
+      "label": 2,
+      "base": {
+        "type": "cylinder",
+        "base": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "radius": 5.0,
+        "height": 21.0
+      },
+      "minus": [],
+      "probe": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "volume": 1649.3361431346414
+    }
+  ],
+  "assembly_bounds": [
+    [
+      -15.0,
+      -15.0,
+      0.0
+    ],
+    [
+      15.0,
+      15.0,
+      25.0
+    ]
+  ],
+  "outer_box": [
+    [
+      -22.5,
+      -22.5,
+      -6.25
+    ],
+    [
+      22.5,
+      22.5,
+      31.25
+    ]
+  ],
+  "cavities": [],
+  "interferences": [],
+  "kernel_crosscheck": [
+    {
+      "name": "tube",
+      "occ_volume": 468.0973053848775,
+      "analytic_volume": 468.0973053848793,
+      "occ_bounds": [
+        -15.0000001,
+        -15.0000001,
+        -1e-07,
+        15.0000001,
+        15.0000001,
+        25.0000001
+      ]
+    },
+    {
+      "name": "rod",
+      "occ_volume": 1649.3361431346416,
+      "analytic_volume": 1649.3361431346414,
+      "occ_bounds": [
+        -5.0000001,
+        -5.0000001,
+        1.9999999,
+        5.0000001,
+        5.0000001,
+        23.0000001
+      ]
+    }
+  ]
+}

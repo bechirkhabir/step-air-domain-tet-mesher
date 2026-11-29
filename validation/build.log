@@ -1,0 +1,55 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 751B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/9] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#4 resolve docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 80.18kB done
+#5 DONE 0.0s
+
+#6 [2/9] RUN apt-get update     && apt-get install -y --no-install-recommends bash git procps util-linux tar gzip        libgl1 libglu1-mesa libxcursor1 libxinerama1 libxft2 libxrender1 libxext6 libgomp1     && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [3/9] RUN python -m pip install --no-cache-dir gmsh==4.15.2 numpy==2.2.6 scipy==1.15.3
+#7 CACHED
+
+#8 [4/9] RUN useradd -u 61873 -m -s /bin/bash runner
+#8 CACHED
+
+#9 [5/9] COPY README.md airmesh.py selfcheck.py /app/
+#9 DONE 0.1s
+
+#10 [6/9] COPY example /app/example
+#10 DONE 0.1s
+
+#11 [7/9] COPY selfcheck_lib /app/selfcheck_lib
+#11 DONE 0.0s
+
+#12 [8/9] RUN chmod 755 /app/airmesh.py /app/selfcheck.py
+#12 DONE 0.6s
+
+#13 [9/9] WORKDIR /app
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.3s done
+#14 exporting manifest sha256:0f484652c7fbe61ce357699f68ff5a28a439a865298f658c02a5708c09bda46c 0.0s done
+#14 exporting config sha256:ac73a3c23ff695e506d64df535783facdbe3eca766c190328ac303af9724263a 0.0s done
+#14 exporting attestation manifest sha256:73f83fb8b170366edffef6b2d3a8288901d85f1031e3cdae5f87d0055ab3ba84 0.0s done
+#14 exporting manifest list sha256:fcf3f8a40032520a9d76a73fe700aa17f059f9bcd207bb9f428b0ab2e3cb3f9a 0.0s done
+#14 naming to docker.io/library/airmesh-task:latest done
+#14 unpacking to docker.io/library/airmesh-task:latest 0.1s done
+#14 DONE 0.6s

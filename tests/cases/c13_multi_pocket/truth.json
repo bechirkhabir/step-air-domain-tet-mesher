@@ -1,0 +1,250 @@
+{
+  "case": "c13_multi_pocket",
+  "kind": "mesh",
+  "clearance_percent_per_side": 20.0,
+  "solids": [
+    {
+      "name": "housing",
+      "label": 1,
+      "base": {
+        "type": "box",
+        "center": [
+          0.0,
+          0.0,
+          10.0
+        ],
+        "size": [
+          44.0,
+          30.0,
+          20.0
+        ],
+        "rotate_z_deg": 0.0
+      },
+      "minus": [
+        {
+          "type": "sphere",
+          "center": [
+            -10.0,
+            0.0,
+            10.0
+          ],
+          "radius": 6.5
+        },
+        {
+          "type": "box",
+          "center": [
+            9.0,
+            0.0,
+            10.0
+          ],
+          "size": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "rotate_z_deg": 0.0
+        },
+        {
+          "type": "cylinder",
+          "base": [
+            17.0,
+            8.0,
+            7.0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "radius": 1.5,
+          "height": 6.0
+        }
+      ],
+      "probe": [
+        0.0,
+        12.0,
+        10.0
+      ],
+      "volume": 24695.241989187074
+    },
+    {
+      "name": "float",
+      "label": 2,
+      "base": {
+        "type": "sphere",
+        "center": [
+          -11.0,
+          0.0,
+          10.0
+        ],
+        "radius": 3.0
+      },
+      "minus": [],
+      "probe": [
+        -11.0,
+        0.0,
+        10.0
+      ],
+      "volume": 113.09733552923254
+    },
+    {
+      "name": "lid_ring",
+      "label": 3,
+      "base": {
+        "type": "torus",
+        "center": [
+          0.0,
+          0.0,
+          24.0
+        ],
+        "axis": [
+          0,
+          1,
+          1
+        ],
+        "major_radius": 4.0,
+        "minor_radius": 0.1
+      },
+      "minus": [],
+      "probe": [
+        4.0,
+        0.0,
+        24.0
+      ],
+      "volume": 0.7895683520871488
+    }
+  ],
+  "assembly_bounds": [
+    [
+      -22.0,
+      -15.0,
+      0.0
+    ],
+    [
+      22.0,
+      15.0,
+      26.92842712474619
+    ]
+  ],
+  "outer_box": [
+    [
+      -30.8,
+      -21.0,
+      -5.385685424949238
+    ],
+    [
+      30.8,
+      21.0,
+      32.31411254969543
+    ]
+  ],
+  "cavities": [
+    {
+      "name": "pocket_round",
+      "inside": {
+        "type": "sphere",
+        "center": [
+          -10.0,
+          0.0,
+          10.0
+        ],
+        "radius": 6.5
+      },
+      "volume": 1037.24917446023,
+      "probe": [
+        -15.0,
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "name": "pocket_square",
+      "inside": {
+        "type": "box",
+        "center": [
+          9.0,
+          0.0,
+          10.0
+        ],
+        "size": [
+          8.0,
+          8.0,
+          8.0
+        ],
+        "rotate_z_deg": 0.0
+      },
+      "volume": 512.0,
+      "probe": [
+        9.0,
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "name": "pocket_slot",
+      "inside": {
+        "type": "cylinder",
+        "base": [
+          17.0,
+          8.0,
+          7.0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "radius": 1.5,
+        "height": 6.0
+      },
+      "volume": 42.411500823462205,
+      "probe": [
+        17.0,
+        8.0,
+        10.0
+      ]
+    }
+  ],
+  "interferences": [],
+  "kernel_crosscheck": [
+    {
+      "name": "housing",
+      "occ_volume": 24695.241989187078,
+      "analytic_volume": 24695.241989187074,
+      "occ_bounds": [
+        -22.0000001,
+        -15.0000001,
+        -1e-07,
+        22.0000001,
+        15.0000001,
+        20.0000001
+      ]
+    },
+    {
+      "name": "float",
+      "occ_volume": 113.09733552923255,
+      "analytic_volume": 113.09733552923254,
+      "occ_bounds": [
+        -14.0000001,
+        -3.0000001,
+        6.9999999,
+        -7.9999999,
+        3.0000001,
+        13.0000001
+      ]
+    },
+    {
+      "name": "lid_ring",
+      "occ_volume": 0.7895683520871463,
+      "analytic_volume": 0.7895683520871488,
+      "occ_bounds": [
+        -4.437808121198815,
+        -3.1660131877808055,
+        20.83398681221919,
+        4.437808121198815,
+        3.1660131877808055,
+        27.16601318778081
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+oracle-1               test.sh exit 0  1247s  files: details.json evidence.json reward.json reward.txt 
+                       {"reward":1.0,"score":1.0,"valid":1,"gate_passed":1,"passed_count":13,"total_cases":13,"case_c01_offset_block":1,"case_c02_face_contact":1,"case_c03_reject_rod":1,"case_c04_edge_vertex_contact":1,"case_c06_thin_coils":1,"case_c07_thin_tube":1,"case_c08_point_contacts":1,"case_c09_lidded_cup":1,"case_c10_fine_ring":1,"case_c11_reject_cross":1,"case_c12_flat_board":1,"case_c13_multi_pocket":1,"case_c15_nested_shells":1}

@@ -1,0 +1,150 @@
+{
+  "case": "c03_reject_rod",
+  "kind": "reject",
+  "clearance_percent_per_side": 25.0,
+  "solids": [
+    {
+      "name": "block",
+      "label": 1,
+      "base": {
+        "type": "box",
+        "center": [
+          0.0,
+          0.0,
+          5.0
+        ],
+        "size": [
+          20.0,
+          20.0,
+          10.0
+        ],
+        "rotate_z_deg": 0.0
+      },
+      "minus": [],
+      "probe": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "volume": 4000.0
+    },
+    {
+      "name": "rod",
+      "label": 2,
+      "base": {
+        "type": "cylinder",
+        "base": [
+          0.0,
+          0.0,
+          9.0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "radius": 3.0,
+        "height": 15.0
+      },
+      "minus": [],
+      "probe": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "volume": 424.11500823462205
+    },
+    {
+      "name": "bead",
+      "label": 3,
+      "base": {
+        "type": "sphere",
+        "center": [
+          0.0,
+          0.0,
+          28.0
+        ],
+        "radius": 4.0
+      },
+      "minus": [],
+      "probe": [
+        0.0,
+        0.0,
+        28.0
+      ],
+      "volume": 268.082573106329
+    }
+  ],
+  "assembly_bounds": [
+    [
+      -10.0,
+      -10.0,
+      0.0
+    ],
+    [
+      10.0,
+      10.0,
+      32.0
+    ]
+  ],
+  "outer_box": [
+    [
+      -15.0,
+      -15.0,
+      -8.0
+    ],
+    [
+      15.0,
+      15.0,
+      40.0
+    ]
+  ],
+  "cavities": [],
+  "interferences": [
+    [
+      "block",
+      "rod"
+    ]
+  ],
+  "kernel_crosscheck": [
+    {
+      "name": "block",
+      "occ_volume": 3999.999999999999,
+      "analytic_volume": 4000.0,
+      "occ_bounds": [
+        -10.0000001,
+        -10.0000001,
+        -1e-07,
+        10.0000001,
+        10.0000001,
+        10.0000001
+      ]
+    },
+    {
+      "name": "rod",
+      "occ_volume": 424.11500823462205,
+      "analytic_volume": 424.11500823462205,
+      "occ_bounds": [
+        -3.0000001,
+        -3.0000001,
+        8.9999999,
+        3.0000001,
+        3.0000001,
+        24.0000001
+      ]
+    },
+    {
+      "name": "bead",
+      "occ_volume": 268.08257310632905,
+      "analytic_volume": 268.082573106329,
+      "occ_bounds": [
+        -4.0000001,
+        -4.0000001,
+        23.9999999,
+        4.0000001,
+        4.0000001,
+        32.0000001
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 20.0,
+  "regions": [
+    {
+      "name": "housing",
+      "probe": [
+        0.0,
+        12.0,
+        10.0
+      ]
+    },
+    {
+      "name": "float",
+      "probe": [
+        -11.0,
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "name": "lid_ring",
+      "probe": [
+        4.0,
+        0.0,
+        24.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 670000,
+  "min_mean_ratio": 0.09
+}

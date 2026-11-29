@@ -1,0 +1,25 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 25.0,
+  "regions": [
+    {
+      "name": "tube",
+      "probe": [
+        14.9,
+        0.0,
+        12.5
+      ]
+    },
+    {
+      "name": "rod",
+      "probe": [
+        0.0,
+        0.0,
+        12.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 1400000,
+  "min_mean_ratio": 0.17
+}

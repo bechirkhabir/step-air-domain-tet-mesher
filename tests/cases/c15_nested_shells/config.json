@@ -1,0 +1,33 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 20.0,
+  "regions": [
+    {
+      "name": "outer_shell",
+      "probe": [
+        0.0,
+        0.0,
+        11.85
+      ]
+    },
+    {
+      "name": "inner_shell",
+      "probe": [
+        0.0,
+        0.0,
+        7.85
+      ]
+    },
+    {
+      "name": "kernel",
+      "probe": [
+        0.5,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 1600000,
+  "min_mean_ratio": 0.097
+}

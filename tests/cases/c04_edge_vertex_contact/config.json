@@ -1,0 +1,49 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 20.0,
+  "regions": [
+    {
+      "name": "cube_a",
+      "probe": [
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "name": "cube_b",
+      "probe": [
+        15.0,
+        15.0,
+        5.0
+      ]
+    },
+    {
+      "name": "cube_c",
+      "probe": [
+        15.0,
+        -5.0,
+        15.0
+      ]
+    },
+    {
+      "name": "dome",
+      "probe": [
+        0.0,
+        26.0,
+        5.0
+      ]
+    },
+    {
+      "name": "dome_ring",
+      "probe": [
+        0.0,
+        32.5,
+        16.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 530000,
+  "min_mean_ratio": 0.11
+}

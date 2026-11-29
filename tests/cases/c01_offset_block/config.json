@@ -1,0 +1,25 @@
+{
+  "units": "mm",
+  "clearance_percent_per_side": 25.0,
+  "regions": [
+    {
+      "name": "block",
+      "probe": [
+        128.6602540378444,
+        -35.0,
+        15.0
+      ]
+    },
+    {
+      "name": "sensor_ring",
+      "probe": [
+        120.0,
+        -35.0,
+        25.0
+      ]
+    }
+  ],
+  "max_surface_deviation_mm": 0.01,
+  "max_tetrahedra": 420000,
+  "min_mean_ratio": 0.15
+}
