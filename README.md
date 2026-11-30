@@ -71,6 +71,22 @@ An assembly passes only if every check passes. The reward is the fraction of ass
 
 Bundle SHA-256: `a970bec3e05c3523763a176568dc15b77214eb42ceb66ff729d121915bd9b0b3`.
 
+## Output labels written by the reference
+
+| Label | Group |
+|---|---|
+| 1, 2, 3, … | volume: the solids in configuration order, named after them |
+| 1001 | volume: the outer air (`air_main`) |
+| 1002, 1003, … | volume: air pockets sealed inside parts, largest first |
+| 2001–2006 | surface: the six box faces (`outer_xmin` … `outer_zmax`) |
+| 3001, … | surface: every interface between two regions, named `regionA__regionB` (for example `yoke__pole`, `conductor__air_main`) |
+
+Each triangle belongs to exactly one surface group, so a solid's whole closed boundary is the union of the interfaces it is part of. The labels are the same in `mesh.msh` (physical groups with names) and `mesh.mesh` (MEDIT references). `report.json` lists every interface with the two regions it separates.
+
+## Changes since the first version
+
+- **Interface surface groups (labels 3001 and up).** The first version of the reference wrote only the six box faces as surface groups, which the specification requires; every other triangle was optional. The reference now also writes every solid-solid and solid-air interface, so each solid's boundary is in both mesh files. The acceptance checks are unchanged, and the reference still scores 1.0 on all 13 cases.
+
 ## Running it
 
 You need Docker. From the repository root:

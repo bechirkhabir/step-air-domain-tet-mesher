@@ -83,6 +83,24 @@ def run(args, log):
         if not faces:
             raise StageError("boolean", f"No air faces found on {OUTER_NAMES[i]}.")
         gmsh.model.addPhysicalGroup(2, sorted(set(faces)), 2001 + i, name=OUTER_NAMES[i])
+    # every surface between two regions (solid-solid, solid-air) as its own surface group, labels 3001 and
+    # up, so the boundary of every solid is in both files; each triangle belongs to exactly one group
+    region_name = {k: r["name"] for k, r in enumerate(regions, start=1)}
+    region_name.update({1001 + i: "air_main" if i == 0 else f"air_cavity_{i}" for i in range(len(air))})
+    box_faces = {abs(f) for faces in outer.values() for f in faces}
+    regions_of_face = {}
+    for vtag, label in labels.items():
+        for _, f in gmsh.model.getBoundary([(3, vtag)], combined=False, oriented=False):
+            regions_of_face.setdefault(abs(f), set()).add(label)
+    faces_of_pair = {}
+    for f, labs in regions_of_face.items():
+        if f not in box_faces and len(labs) == 2:
+            faces_of_pair.setdefault(tuple(sorted(labs)), []).append(f)
+    interfaces = []
+    for i, (pair, faces) in enumerate(sorted(faces_of_pair.items())):
+        name = f"{region_name[pair[0]]}__{region_name[pair[1]]}"
+        gmsh.model.addPhysicalGroup(2, sorted(faces), 3001 + i, name=name)
+        interfaces.append({"label": 3001 + i, "name": name, "between": list(pair)})
 
     meshing.configure()
     plan = meshing.SizePlan(solid_tags, air, outer, deviation, box_lo, box_hi, asm_lo, asm_hi)
@@ -141,6 +159,7 @@ def run(args, log):
                          "volume_mm3": vol_by[1001 + i], "touches_outer_boundary": c["touches_outer_boundary"]}
                         for i, c in enumerate(air)],
         "outer_faces": {name: 2001 + i for i, name in enumerate(OUTER_NAMES)},
+        "interfaces": interfaces,
         "counts": {"nodes": int(len(np.unique(result["tets"]))), "tetrahedra": ntet},
         "quality": {"min_mean_ratio": float(result["ratio"].min()), "mean_mean_ratio": float(result["ratio"].mean())},
         "checks": ["regions matched by probe", "no positive-volume interference", "air and solids partition the box",
